@@ -1,0 +1,16 @@
+<svg viewBox="0 0 412 184" width="412" height="184" xmlns="http://www.w3.org/2000/svg">
+  <defs><style>.m{font-family:'JetBrains Mono',ui-monospace,Menlo,Consolas,monospace}</style></defs>
+  <rect x="0.5" y="0.5" width="411" height="183" rx="8" fill="#0e141b" stroke="#1c2733"/>
+  <circle cx="18" cy="21" r="3.5" fill="#a855f7"/>
+  <text x="29" y="25" fill="#c9d4e0" font-size="12.5" font-weight="700" class="m">[1] UniSwap</text>
+  <text x="396" y="25" text-anchor="end" fill="#6b7c8f" font-size="11.5" class="m">TypeScript</text>
+  <text x="15" y="47" fill="#a855f7" font-size="11.5" class="m">&gt; github.com/Tanzim3010/UniSwap</text>
+  <g fill="#6b7c8f" font-size="12" class="m">
+    <text x="15" y="72">Campus marketplace REST API for AIUB students to</text>
+    <text x="15" y="91">buy and sell second-hand items. NestJS,</text>
+    <text x="15" y="110">PostgreSQL, JWT auth, role-based access, email</text>
+    <text x="15" y="129">verification, Swagger docs.</text>
+  </g>
+  <line x1="15" y1="149" x2="397" y2="149" stroke="#1c2733"/>
+  <text id="meta-uniswap" x="15" y="169" fill="#6b7c8f" font-size="11" class="m">TypeScript · ★ 0 · Forks 0 · OSS</text>
+</svg>

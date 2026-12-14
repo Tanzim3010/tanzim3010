@@ -1,0 +1,15 @@
+<svg viewBox="0 0 412 138" width="412" height="138" xmlns="http://www.w3.org/2000/svg">
+  <defs><style>.m{font-family:'JetBrains Mono',ui-monospace,Menlo,Consolas,monospace}</style></defs>
+  <rect x="0.5" y="0.5" width="411" height="137" rx="10" fill="#0e141b" stroke="#1c2733"/>
+  <line x1="1" y1="33" x2="411" y2="33" stroke="#1c2733"/>
+  <text x="16" y="21" fill="#c9d4e0" font-size="11.5" font-weight="500" class="m">$ cat now.txt</text>
+  <g font-size="12" class="m">
+    <text x="16" y="57" fill="#a855f7">building</text>
+    <text x="108" y="57" fill="#c9d4e0">UniSwap's Next.js frontend, next up</text>
+    <text x="108" y="75" fill="#c9d4e0">after the API</text>
+    <text x="16" y="98" fill="#a855f7">learning</text>
+    <text x="108" y="98" fill="#c9d4e0">AWS cloud basics and sharper DSA</text>
+    <text x="16" y="121" fill="#a855f7">studying</text>
+    <text x="108" y="121" fill="#c9d4e0">Computational Theory at AIUB</text>
+  </g>
+</svg>

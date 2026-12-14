@@ -1,0 +1,11 @@
+<svg viewBox="0 0 412 136" width="412" height="136" xmlns="http://www.w3.org/2000/svg">
+  <defs><style>.m{font-family:'JetBrains Mono',ui-monospace,Menlo,Consolas,monospace}</style></defs>
+  <rect x="0.5" y="0.5" width="411" height="135" rx="8" fill="#0e141b" stroke="#1c2733"/>
+  <circle cx="18" cy="21" r="3.5" fill="#60a5fa"/>
+  <text x="29" y="25" fill="#c9d4e0" font-size="12.5" font-weight="700" class="m">[3] Tetris</text>
+  <text x="396" y="25" text-anchor="end" fill="#6b7c8f" font-size="11.5" class="m">Python</text>
+  <text x="15" y="47" fill="#60a5fa" font-size="11.5" class="m">&gt; github.com/Tanzim3010/Tetris</text>
+  <text x="15" y="72" fill="#6b7c8f" font-size="12" class="m">A simple Tetris game made with Python.</text>
+  <line x1="15" y1="101" x2="397" y2="101" stroke="#1c2733"/>
+  <text id="meta-tetris" x="15" y="121" fill="#6b7c8f" font-size="11" class="m">Python · ★ 0 · Forks 0 · OSS</text>
+</svg>

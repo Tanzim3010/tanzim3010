@@ -1,0 +1,29 @@
+<svg viewBox="0 0 840 128" width="840" height="128" xmlns="http://www.w3.org/2000/svg">
+  <defs><style>.m{font-family:'JetBrains Mono',ui-monospace,Menlo,Consolas,monospace}</style></defs>
+  <rect x="0.5" y="0.5" width="839" height="39" rx="8" fill="#0e141b" stroke="#1c2733"/>
+  <text x="16" y="24" fill="#c9d4e0" font-size="12" font-weight="700" class="m">TECH I PLAY WITH</text>
+  <text x="824" y="24" text-anchor="end" fill="#6b7c8f" font-size="12" class="m">learning in public</text>
+
+  <g transform="translate(0, 54)" font-size="11.5" font-weight="700" class="m">
+    <g transform="translate(0,0)"><rect width="104" height="26" rx="4" fill="#222d3a"/><text x="41" y="17" text-anchor="middle" fill="#c9d4e0">TypeScript</text><path d="M82 0h18a4 4 0 0 1 4 4v18a4 4 0 0 1-4 4H82z" fill="#3178c6"/><circle cx="93" cy="13" r="3" fill="#fff"/></g>
+    <g transform="translate(112,0)"><rect width="78" height="26" rx="4" fill="#222d3a"/><text x="28" y="17" text-anchor="middle" fill="#c9d4e0">NestJS</text><path d="M56 0h18a4 4 0 0 1 4 4v18a4 4 0 0 1-4 4H56z" fill="#e0234e"/><circle cx="67" cy="13" r="3" fill="#fff"/></g>
+    <g transform="translate(198,0)"><rect width="84" height="26" rx="4" fill="#222d3a"/><text x="31" y="17" text-anchor="middle" fill="#c9d4e0">Next.js</text><path d="M62 0h18a4 4 0 0 1 4 4v18a4 4 0 0 1-4 4H62z" fill="#3a3a3a"/><circle cx="73" cy="13" r="3" fill="#fff"/></g>
+    <g transform="translate(290,0)"><rect width="84" height="26" rx="4" fill="#222d3a"/><text x="31" y="17" text-anchor="middle" fill="#c9d4e0">Node.js</text><path d="M62 0h18a4 4 0 0 1 4 4v18a4 4 0 0 1-4 4H62z" fill="#3c873a"/><circle cx="73" cy="13" r="3" fill="#fff"/></g>
+    <g transform="translate(382,0)"><rect width="104" height="26" rx="4" fill="#222d3a"/><text x="41" y="17" text-anchor="middle" fill="#c9d4e0">PostgreSQL</text><path d="M82 0h18a4 4 0 0 1 4 4v18a4 4 0 0 1-4 4H82z" fill="#336791"/><circle cx="93" cy="13" r="3" fill="#fff"/></g>
+    <g transform="translate(494,0)"><rect width="72" height="26" rx="4" fill="#222d3a"/><text x="25" y="17" text-anchor="middle" fill="#c9d4e0">MySQL</text><path d="M50 0h18a4 4 0 0 1 4 4v18a4 4 0 0 1-4 4H50z" fill="#4479a1"/><circle cx="61" cy="13" r="3" fill="#fff"/></g>
+    <g transform="translate(574,0)"><rect width="104" height="26" rx="4" fill="#222d3a"/><text x="41" y="17" text-anchor="middle" fill="#c9d4e0">SQL Server</text><path d="M82 0h18a4 4 0 0 1 4 4v18a4 4 0 0 1-4 4H82z" fill="#cc2927"/><circle cx="93" cy="13" r="3" fill="#fff"/></g>
+    <g transform="translate(686,0)"><rect width="52" height="26" rx="4" fill="#222d3a"/><text x="15" y="17" text-anchor="middle" fill="#c9d4e0">C#</text><path d="M30 0h18a4 4 0 0 1 4 4v18a4 4 0 0 1-4 4H30z" fill="#68217a"/><circle cx="41" cy="13" r="3" fill="#fff"/></g>
+    <g transform="translate(746,0)"><rect width="58" height="26" rx="4" fill="#222d3a"/><text x="18" y="17" text-anchor="middle" fill="#c9d4e0">C++</text><path d="M36 0h18a4 4 0 0 1 4 4v18a4 4 0 0 1-4 4H36z" fill="#00599c"/><circle cx="47" cy="13" r="3" fill="#fff"/></g>
+  </g>
+
+  <g transform="translate(0, 88)" font-size="11.5" font-weight="700" class="m">
+    <g transform="translate(0,0)"><rect width="46" height="26" rx="4" fill="#222d3a"/><text x="12" y="17" text-anchor="middle" fill="#c9d4e0">C</text><path d="M24 0h18a4 4 0 0 1 4 4v18a4 4 0 0 1-4 4H24z" fill="#555e8a"/><circle cx="35" cy="13" r="3" fill="#fff"/></g>
+    <g transform="translate(54,0)"><rect width="66" height="26" rx="4" fill="#222d3a"/><text x="22" y="17" text-anchor="middle" fill="#c9d4e0">Java</text><path d="M44 0h18a4 4 0 0 1 4 4v18a4 4 0 0 1-4 4H44z" fill="#d97a00"/><circle cx="55" cy="13" r="3" fill="#fff"/></g>
+    <g transform="translate(128,0)"><rect width="78" height="26" rx="4" fill="#222d3a"/><text x="28" y="17" text-anchor="middle" fill="#c9d4e0">Python</text><path d="M56 0h18a4 4 0 0 1 4 4v18a4 4 0 0 1-4 4H56z" fill="#3776ab"/><circle cx="67" cy="13" r="3" fill="#fff"/></g>
+    <g transform="translate(214,0)"><rect width="104" height="26" rx="4" fill="#222d3a"/><text x="41" y="17" text-anchor="middle" fill="#c9d4e0">JavaScript</text><path d="M82 0h18a4 4 0 0 1 4 4v18a4 4 0 0 1-4 4H82z" fill="#b89f00"/><circle cx="93" cy="13" r="3" fill="#fff"/></g>
+    <g transform="translate(326,0)"><rect width="72" height="26" rx="4" fill="#222d3a"/><text x="25" y="17" text-anchor="middle" fill="#c9d4e0">HTML5</text><path d="M50 0h18a4 4 0 0 1 4 4v18a4 4 0 0 1-4 4H50z" fill="#e34f26"/><circle cx="61" cy="13" r="3" fill="#fff"/></g>
+    <g transform="translate(406,0)"><rect width="66" height="26" rx="4" fill="#222d3a"/><text x="22" y="17" text-anchor="middle" fill="#c9d4e0">CSS3</text><path d="M44 0h18a4 4 0 0 1 4 4v18a4 4 0 0 1-4 4H44z" fill="#1572b6"/><circle cx="55" cy="13" r="3" fill="#fff"/></g>
+    <g transform="translate(480,0)"><rect width="58" height="26" rx="4" fill="#222d3a"/><text x="18" y="17" text-anchor="middle" fill="#c9d4e0">Git</text><path d="M36 0h18a4 4 0 0 1 4 4v18a4 4 0 0 1-4 4H36z" fill="#f05032"/><circle cx="47" cy="13" r="3" fill="#fff"/></g>
+    <g transform="translate(546,0)"><rect width="58" height="26" rx="4" fill="#222d3a"/><text x="18" y="17" text-anchor="middle" fill="#c9d4e0">AWS</text><path d="M36 0h18a4 4 0 0 1 4 4v18a4 4 0 0 1-4 4H36z" fill="#b45f06"/><circle cx="47" cy="13" r="3" fill="#fff"/></g>
+  </g>
+</svg>

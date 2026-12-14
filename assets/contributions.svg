@@ -1,0 +1,18 @@
+<svg viewBox="0 0 840 218" width="840" height="218" xmlns="http://www.w3.org/2000/svg">
+  <defs><style>.m{font-family:'JetBrains Mono',ui-monospace,Menlo,Consolas,monospace}</style></defs>
+  <rect x="0.5" y="0.5" width="839" height="217" rx="10" fill="#0e141b" stroke="#1c2733"/>
+  <line x1="1" y1="33" x2="839" y2="33" stroke="#1c2733"/>
+  <text x="16" y="21" fill="#c9d4e0" font-size="11.5" font-weight="500" class="m">[contributions]</text>
+  <text x="824" y="21" text-anchor="end" fill="#6b7c8f" font-size="11" class="m">@tanzim3010</text>
+  <text x="16" y="60" fill="#c9d4e0" font-size="13.5" font-weight="700" class="m">259 contributions in the last year</text>
+  <text x="16" y="130" fill="#6b7c8f" font-size="12" class="m">Run Actions → "Update Profile Widgets" once to populate live cells.</text>
+  <g transform="translate(715, 193)" font-size="10.5" fill="#6b7c8f" class="m">
+    <text x="0" y="8">less</text>
+    <rect x="30" width="10" height="10" rx="2" fill="#151c24"/>
+    <rect x="44" width="10" height="10" rx="2" fill="#0e4429"/>
+    <rect x="58" width="10" height="10" rx="2" fill="#006d32"/>
+    <rect x="72" width="10" height="10" rx="2" fill="#26a641"/>
+    <rect x="86" width="10" height="10" rx="2" fill="#39d353"/>
+    <text x="102" y="8">more</text>
+  </g>
+</svg>

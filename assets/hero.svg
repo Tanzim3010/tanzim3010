@@ -14,58 +14,58 @@
     </style>
   </defs>
 
-  <!-- Outer window -->
-  <rect x="0.5" y="0.5" width="839" height="249" rx="10" fill="#0e141b" stroke="#1c2733"/>
+  
+  <rect x="0.5" y="0.5" width="839" height="249" rx="10" fill="#0e141b" stroke="#1c2733" />
 
-  <!-- Title bar -->
-  <line x1="1" y1="34" x2="839" y2="34" stroke="#1c2733"/>
-  <circle cx="19" cy="17" r="4.5" fill="#f87171"/>
-  <circle cx="35" cy="17" r="4.5" fill="#fbbf24"/>
-  <circle cx="51" cy="17" r="4.5" fill="#a855f7"/>
+  
+  <line x1="1" y1="34" x2="839" y2="34" stroke="#1c2733" />
+  <circle cx="19" cy="17" r="4.5" fill="#f87171" />
+  <circle cx="35" cy="17" r="4.5" fill="#fbbf24" />
+  <circle cx="51" cy="17" r="4.5" fill="#a855f7" />
   <text x="420" y="21" text-anchor="middle" fill="#c9d4e0" font-size="11.5" font-weight="500" class="mono">tanzim3010@github: ~/profile — zsh</text>
   <text x="824" y="21" text-anchor="end" fill="#6b7c8f" font-size="11" class="mono">tmux 3.4</text>
 
-  <!-- Pane 0: identity -->
-  <rect x="12" y="46" width="230" height="168" rx="4" fill="#0e141b" stroke="#1c2733"/>
+  
+  <rect x="12" y="46" width="230" height="168" rx="4" fill="#0e141b" stroke="#1c2733" />
   <text x="24" y="63" fill="#6b7c8f" font-size="11" class="mono">[pane 0: identity]</text>
 
-  <!-- Purple avatar frame -->
-  <rect x="24" y="72" width="206" height="90" fill="#05070a" stroke="#a855f7" stroke-width="1"/>
+  
+  <rect x="24" y="72" width="206" height="90" fill="#05070a" stroke="#a855f7" stroke-width="1" />
 
-  <!-- Sleeping pixel-art cat -->
-  <g transform="translate(74, 79) scale(3)" shape-rendering="crispEdges">
-    <!-- White pixel outline -->
+  
+  <g transform="translate(74, 79) scale(3)">
+    
     <path fill="#f8fafc" d="
       M11 6h2v1h1v1h1v1h2v-1h1v-1h1v-1h2v1h1v7h1v4h-1v1h-1v1h-13v-1h-2v-1h-1v1h-3v-1h-1v-3h1v-1h4v-2h1v-1h1v-1h1v-1h1v-1h1z
-    "/>
-    <!-- Black cat fill -->
+    " />
+    
     <path fill="#05070a" d="
-      M11 7h2v1h1v1h1v1h2v-1h1v-1h1v-1h2v7h1v4h-1v1h-13v-1h-2v-1h-2v1h-2v-2h4v-2h1v-1h1v-1h1v-1h1v-1h1z
-    "/>
-    <!-- Inner ear white highlights -->
-    <path fill="#f8fafc" d="M12 8h1v2h-2v-1h1z M20 8h1v2h-2v-1h1z"/>
-    <!-- Closed sleeping eyes -->
-    <rect x="13" y="16" width="3" height="1" fill="#f8fafc"/>
-    <rect x="18" y="16" width="3" height="1" fill="#f8fafc"/>
+      M11 7h2v1h1v1h1v1h2v-1h1v-1h1v-1h2v7h1v4h-1v1h-1v1h-13v-1h-2v-1h-2v1h-2v-2h4v-2h1v-1h1v-1h1v-1h1v-1h1z
+    " />
+    
+    <path fill="#f8fafc" d="M12 8h1v2h-2v-1h1z M20 8h1v2h-2v-1h1z" />
+    
+    <rect x="13" y="16" width="3" height="1" fill="#f8fafc" />
+    <rect x="18" y="16" width="3" height="1" fill="#f8fafc" />
 
-    <!-- Floating z z z -->
+    
     <g class="z1" fill="#f8fafc">
-      <path d="M25 8h3v1h-1v1h-1v1h2v1h-3v-1h1v-1h1v-1h-2z"/>
+      <path d="M25 8h3v1h-1v1h-1v1h2v1h-3v-1h1v-1h1v-1h-2z" />
     </g>
     <g class="z2" fill="#f8fafc">
-      <path d="M29 5h2v1h-1v1h1v1h-2v-1h1v-1h-1z"/>
+      <path d="M29 5h2v1h-1v1h1v1h-2v-1h1v-1h-1z" />
     </g>
     <g class="z3" fill="#f8fafc">
-      <path d="M32 2h2v1h-1v1h1v1h-2v-1h1v-1h-1z"/>
+      <path d="M32 2h2v1h-1v1h1v1h-2v-1h1v-1h-1z" />
     </g>
   </g>
 
   <text x="24" y="180" fill="#a855f7" font-size="12" class="mono">$ whoami</text>
   <text x="24" y="198" fill="#c9d4e0" font-size="12" font-weight="700" class="mono">tanzim3010 (Tanzimul Islam)</text>
-  <rect x="223" y="187" width="6.5" height="13" fill="#a855f7" class="cur"/>
+  <rect x="223" y="187" width="6.5" height="13" fill="#a855f7" class="cur" />
 
-  <!-- Pane 1: neofetch --github -->
-  <rect x="254" y="46" width="574" height="168" rx="4" fill="#0e141b" stroke="#1c2733"/>
+  
+  <rect x="254" y="46" width="574" height="168" rx="4" fill="#0e141b" stroke="#1c2733" />
   <text x="268" y="63" fill="#6b7c8f" font-size="11" class="mono">[pane 1: neofetch --github]</text>
   <text x="268" y="84" fill="#38bdf8" font-size="13" font-weight="700" class="mono">tanzim3010@github.com</text>
 
@@ -83,22 +83,22 @@
     <text id="repos-val" x="326" y="166" fill="#c9d4e0" font-weight="700">: 26 public · ★ 1 stars</text>
   </g>
 
-  <!-- Swatches -->
+  
   <g transform="translate(268, 180)">
-    <rect x="0" width="20" height="11" rx="2" fill="#1f2937"/>
-    <rect x="26" width="20" height="11" rx="2" fill="#f87171"/>
-    <rect x="52" width="20" height="11" rx="2" fill="#34d399"/>
-    <rect x="78" width="20" height="11" rx="2" fill="#fbbf24"/>
-    <rect x="104" width="20" height="11" rx="2" fill="#60a5fa"/>
-    <rect x="130" width="20" height="11" rx="2" fill="#f472b6"/>
-    <rect x="156" width="20" height="11" rx="2" fill="#38bdf8"/>
-    <rect x="182" width="20" height="11" rx="2" fill="#f3f4f6"/>
+    <rect x="0" width="20" height="11" rx="2" fill="#1f2937" />
+    <rect x="26" width="20" height="11" rx="2" fill="#f87171" />
+    <rect x="52" width="20" height="11" rx="2" fill="#34d399" />
+    <rect x="78" width="20" height="11" rx="2" fill="#fbbf24" />
+    <rect x="104" width="20" height="11" rx="2" fill="#60a5fa" />
+    <rect x="130" width="20" height="11" rx="2" fill="#f472b6" />
+    <rect x="156" width="20" height="11" rx="2" fill="#38bdf8" />
+    <rect x="182" width="20" height="11" rx="2" fill="#f3f4f6" />
   </g>
   <text x="814" y="203" text-anchor="end" fill="#6b7c8f" font-size="11" class="mono">shell: zsh · live</text>
 
-  <!-- Bottom status bar -->
-  <line x1="1" y1="224" x2="839" y2="224" stroke="#1c2733"/>
-  <rect x="12" y="229" width="54" height="16" rx="2" fill="#a855f7"/>
+  
+  <line x1="1" y1="224" x2="839" y2="224" stroke="#1c2733" />
+  <rect x="12" y="229" width="54" height="16" rx="2" fill="#a855f7" />
   <text x="39" y="240" text-anchor="middle" fill="#ffffff" font-size="10.5" font-weight="700" class="mono">NORMAL</text>
   <text x="76" y="240" fill="#6b7c8f" font-size="11" class="mono">0:profile* 1:repos 2:widgets 3:about</text>
   <text x="826" y="240" text-anchor="end" fill="#6b7c8f" font-size="11" class="mono">UTF-8 | LIVE | 100%</text>

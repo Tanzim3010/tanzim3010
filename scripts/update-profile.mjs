@@ -13,62 +13,6 @@ async function getJson(url, useAuth = false) {
   return res.json();
 }
 
-function buildContributionsSvg(data) {
-  const cols = ["#151c24", "#0e4429", "#006d32", "#26a641", "#39d353"];
-  const months = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
-  const map = new Map(data.contributions.map((c) => [c.date, c]));
-
-  const end = new Date();
-  end.setUTCHours(0, 0, 0, 0);
-  const start = new Date(end);
-  start.setUTCDate(end.getUTCDate() - 364 - end.getUTCDay());
-
-  let cells = "";
-  let labels = "";
-  let prevMonth = -1;
-
-  for (let i = 0; i < 371; i++) {
-    const d = new Date(start);
-    d.setUTCDate(start.getUTCDate() + i);
-    if (d > end) break;
-
-    const col = Math.floor(i / 7);
-    const row = i % 7;
-    const x = 16 + col * 15;
-    const y = 92 + row * 13;
-
-    if (row === 0 && d.getUTCMonth() !== prevMonth) {
-      prevMonth = d.getUTCMonth();
-      labels += `<text x="${x}" y="82" fill="#6b7c8f" font-size="10.5" class="m">${months[prevMonth]}</text>`;
-    }
-
-    const key = d.toISOString().slice(0, 10);
-    const item = map.get(key) || { level: 0, count: 0 };
-    cells += `<rect x="${x}" y="${y}" width="11" height="11" rx="2" fill="${cols[item.level] || cols[0]}"><title>${key}: ${item.count} contributions</title></rect>`;
-  }
-
-  const total = data.total?.lastYear ?? 0;
-  return `<svg viewBox="0 0 840 218" width="840" height="218" xmlns="http://www.w3.org/2000/svg">
-  <defs><style>.m{font-family:${MONO}}</style></defs>
-  <rect x="0.5" y="0.5" width="839" height="217" rx="10" fill="#0e141b" stroke="#1c2733"/>
-  <line x1="1" y1="33" x2="839" y2="33" stroke="#1c2733"/>
-  <text x="16" y="21" fill="#c9d4e0" font-size="11.5" font-weight="500" class="m">[contributions]</text>
-  <text x="824" y="21" text-anchor="end" fill="#6b7c8f" font-size="11" class="m">@${USER}</text>
-  <text x="16" y="60" fill="#c9d4e0" font-size="13.5" font-weight="700" class="m">${total} contributions in the last year</text>
-  ${labels}
-  ${cells}
-  <g transform="translate(715, 193)" font-size="10.5" fill="#6b7c8f" class="m">
-    <text x="0" y="8">less</text>
-    <rect x="30" width="10" height="10" rx="2" fill="#151c24"/>
-    <rect x="44" width="10" height="10" rx="2" fill="#0e4429"/>
-    <rect x="58" width="10" height="10" rx="2" fill="#006d32"/>
-    <rect x="72" width="10" height="10" rx="2" fill="#26a641"/>
-    <rect x="86" width="10" height="10" rx="2" fill="#39d353"/>
-    <text x="102" y="8">more</text>
-  </g>
-</svg>\n`;
-}
-
 function buildStreakSvg(contributions) {
   const sorted = [...contributions].sort((a, b) => a.date.localeCompare(b.date));
   let longest = 0;
@@ -188,7 +132,6 @@ async function main() {
     getJson(`https://github-contributions-api.jogruber.de/v4/${USER}?y=last`),
   ]);
 
-  fs.writeFileSync("assets/contributions.svg", buildContributionsSvg(contrib));
   fs.writeFileSync("assets/streak.svg", buildStreakSvg(contrib.contributions));
 
   const prCount = prs?.total_count ?? 9;

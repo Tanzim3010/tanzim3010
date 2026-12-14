@@ -26,9 +26,6 @@
   <img src="./assets/streak.svg" width="49.2%" alt="GitHub Streak" />
 </p>
 
-<img src="./assets/contrib-header.svg" alt="Contributions" width="100%" />
-<img src="./assets/contributions.svg" alt="GitHub Contribution Heatmap" width="100%" />
-
 <img src="./assets/tech.svg" alt="Tech I Play With" width="100%" />
 
 <p>

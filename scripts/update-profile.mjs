@@ -165,11 +165,11 @@ async function main() {
   }
 
   const cardSpecs = [
-    ["uniswap", "TypeScript", "assets/repo-uniswap.svg"],
-    ["greygym", "C#", "assets/repo-greygym.svg"],
-    ["tetris", "Python", "assets/repo-tetris.svg"],
-    ["skycast", "CSS", "assets/repo-skycast.svg"],
-  ];
+  ["uniswap", "TypeScript", "assets/repo-uniswap.svg"],
+  ["specscout", "TypeScript", "assets/repo-specscout.svg"],
+  ["greygym", "C#", "assets/repo-greygym.svg"],
+  ["tetris", "Python", "assets/repo-tetris.svg"],
+];
 
   for (const [name, lang, file] of cardSpecs) {
     const r = repoMap.get(name);

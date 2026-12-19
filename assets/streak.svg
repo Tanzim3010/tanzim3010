@@ -11,12 +11,12 @@
     <path fill="#a855f7" d="M5 0h2v2h1v2h1v2h1v4h-1v2H8v1H4v-1H3v-2H2V8h1V6h1V3h1z"/>
     <path fill="#fbbf24" d="M5 7h2v2h1v3H4V9h1z"/>
   </g>
-  <text x="68" y="84" fill="#c9d4e0" font-size="34" font-weight="700" class="m">0</text>
+  <text x="68" y="84" fill="#c9d4e0" font-size="34" font-weight="700" class="m">1</text>
   <text x="96" y="84" fill="#a855f7" font-size="11.5" font-weight="700" class="m">DAYS</text>
-  <text x="68" y="101" fill="#6b7c8f" font-size="10.5" class="m">CURRENT STREAK · IDLE</text>
+  <text x="68" y="101" fill="#6b7c8f" font-size="10.5" class="m">CURRENT STREAK · ACTIVE</text>
   <line x1="312" y1="54" x2="312" y2="104" stroke="#1c2733"/>
   <text x="328" y="70" fill="#6b7c8f" font-size="10.5" class="m">LONGEST</text>
   <text x="328" y="90" fill="#c9d4e0" font-size="15" font-weight="700" class="m">6d</text>
   <text x="16" y="132" fill="#6b7c8f" font-size="11" class="m">LAST 14 DAYS</text>
-  <g transform="translate(16, 144)"><rect x="0" width="24" height="7" rx="1" fill="#1c2733"/><rect x="27" width="24" height="7" rx="1" fill="#60a5fa"/><rect x="54" width="24" height="7" rx="1" fill="#60a5fa"/><rect x="81" width="24" height="7" rx="1" fill="#1c2733"/><rect x="108" width="24" height="7" rx="1" fill="#60a5fa"/><rect x="135" width="24" height="7" rx="1" fill="#60a5fa"/><rect x="162" width="24" height="7" rx="1" fill="#60a5fa"/><rect x="189" width="24" height="7" rx="1" fill="#60a5fa"/><rect x="216" width="24" height="7" rx="1" fill="#60a5fa"/><rect x="243" width="24" height="7" rx="1" fill="#1c2733"/><rect x="270" width="24" height="7" rx="1" fill="#1c2733"/><rect x="297" width="24" height="7" rx="1" fill="#1c2733"/><rect x="324" width="24" height="7" rx="1" fill="#1c2733"/><rect x="351" width="24" height="7" rx="1" fill="#1c2733"/></g>
+  <g transform="translate(16, 144)"><rect x="0" width="24" height="7" rx="1" fill="#1c2733"/><rect x="27" width="24" height="7" rx="1" fill="#60a5fa"/><rect x="54" width="24" height="7" rx="1" fill="#60a5fa"/><rect x="81" width="24" height="7" rx="1" fill="#1c2733"/><rect x="108" width="24" height="7" rx="1" fill="#60a5fa"/><rect x="135" width="24" height="7" rx="1" fill="#60a5fa"/><rect x="162" width="24" height="7" rx="1" fill="#60a5fa"/><rect x="189" width="24" height="7" rx="1" fill="#60a5fa"/><rect x="216" width="24" height="7" rx="1" fill="#60a5fa"/><rect x="243" width="24" height="7" rx="1" fill="#1c2733"/><rect x="270" width="24" height="7" rx="1" fill="#1c2733"/><rect x="297" width="24" height="7" rx="1" fill="#1c2733"/><rect x="324" width="24" height="7" rx="1" fill="#1c2733"/><rect x="351" width="24" height="7" rx="1" fill="#a855f7"/></g>
 </svg>

@@ -14,11 +14,11 @@
 
 <p>
   <a href="https://github.com/Tanzim3010/UniSwap"><img src="./assets/repo-uniswap.svg" width="49.2%" alt="UniSwap" /></a>
-  <a href="https://github.com/Tanzim3010/GreyGym"><img src="./assets/repo-greygym.svg" width="49.2%" alt="GreyGym" /></a>
+  <a href="https://github.com/Tanzim3010/SpecScout"><img src="./assets/repo-specscout.svg" width="49.2%" alt="SpecScout" /></a>
 </p>
 <p>
+  <a href="https://github.com/Tanzim3010/GreyGym"><img src="./assets/repo-greygym.svg" width="49.2%" alt="GreyGym" /></a>
   <a href="https://github.com/Tanzim3010/Tetris"><img src="./assets/repo-tetris.svg" width="49.2%" alt="Tetris" /></a>
-  <a href="https://github.com/Tanzim3010/SkyCast"><img src="./assets/repo-skycast.svg" width="49.2%" alt="SkyCast" /></a>
 </p>
 
 <p>
